@@ -161,22 +161,12 @@ content: "photographer";
 p{
     display: inline;
 }
-.Blog h1::after{
-    content: "";
-    position: absolute;
-    bottom: -4;
-    top: 100px;
-    left: 200px;
-background-color: rgb(0, 174, 255);
-width: 75px;
-height: 4px;
-
-}
 .web-d{
     transition: all 1s;
 
 }
 .Portfolio {
+    
     overflow: hidden;
 }
 .dolor i:hover{
@@ -198,68 +188,6 @@ background-color: blue;
     transition: 1s;
 background-attachment: fixed;
 }
-.Services :after{
-    content: "";
-    position: absolute;
-    bottom: 0;
-    top: 90px;
-    right: 200px;
-background-color: rgb(0, 110, 255);
-width: 100px;
-height: 4px;
-
-}
-.Services {
-    position: relative;
-
-}
-.Portfolio ::after{
-    content: "";
-    position: absolute;
-    bottom: -4;
-    top: 90px;
-    left: 190px;
-background-color: rgb(0, 153, 255);
-width: 140px;
-height: 4px;
-
-}
-.Portfolio {
-    position: relative;
-
-}
-.Message ::after{
-    content: "";
-    position: absolute;
-    bottom: -4;
-    top: 58px;
-    left: 20px;
-background-color: rgb(4, 0, 255);
-width:90px;
-height: 4px;
-
-}
-.Message {
-    position: relative;
-
-}
-.Get ::after{
-    content: "";
-    position: absolute;
-    bottom: -4;
-    top: 58px;
-    left: 20px;
-background-color: rgb(4, 0, 255);
-width:90px;
-height: 4px;
-
-}
-.Get {
-    position: relative;
-
-}
-
-
 .plus6{
 margin-left: 40px;
 padding: 10px;
